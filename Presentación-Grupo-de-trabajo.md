@@ -1,6 +1,6 @@
 
 ## ¿Cómo nos hacemos llamar?
-Nuestro grupo de desarrollo se llama **P**Generic **T**ransactional **P**roject .
+Nuestro grupo de desarrollo se llama **G**eneric **T**ransactional **P**roject .
 
 ## Nombre del proyecto
 -----, una aplicación que modernizará la forma en que solicitamos servicios
