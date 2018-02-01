@@ -1,13 +1,13 @@
 
 ## ¿Cómo nos hacemos llamar?
-Nuestro grupo de desarrollo se llama **P**Generic **T**ransactional **P**roject (PI π).
+Nuestro grupo de desarrollo se llama **P**Generic **T**ransactional **P**roject .
 
 ## Nombre del proyecto
 -----, una aplicación que modernizará la forma en que solicitamos servicios
 
 ## Integrantes
 
-#
+
 ### Christian Rojas
 
 ![](https://avatars2.githubusercontent.com/u/30396992?v=4&u=20ab63c87a1e5132b1b2eb9bc1075880dd8b8a56&s=150)
