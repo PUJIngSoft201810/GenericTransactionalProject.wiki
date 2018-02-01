@@ -11,11 +11,11 @@ Nuestro grupo de desarrollo se llama **G**eneric **T**ransactional **P**roject .
 
 
 
-### Michael Andres Vargas
+### Michael Andrés Vargas
 
 ![](https://avatars0.githubusercontent.com/u/35834018?s=400&u=9c16495a0f80317288daae9fc19b0d45fe982aa2&v=4)
 
-Estudiante de Séptimo semestre de **I**ngeniería de **S**istemas, intereses en Arquitectura y Construcción de Software. manejo de lenguajes de programación: C++, Java, SQL. Pasatiempos futbol, naipes, acondicionamiento físico.
+Estudiante de Séptimo semestre de **I**ngeniería de **S**istemas, intereses en Arquitectura y Construcción de Software. manejo de lenguajes de programación: C++, Java, SQL. Pasatiempos fútbol, naipes, acondicionamiento físico.
 
 
 ### Christian Rojas Díaz
