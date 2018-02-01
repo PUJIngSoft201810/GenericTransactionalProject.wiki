@@ -5,10 +5,15 @@ Nuestro grupo de desarrollo se llama **G**eneric **T**ransactional **P**roject .
 ## Nombre del proyecto
 -----, una aplicación que modernizará la forma en que solicitamos servicios
 
+### Michael Andres Vargas
+
+![](https://)
+
+Estudiante de 7mo semestre de Ingeniería de Sistemas 
 ## Integrantes
 
 
-### Christian Rojas
+### Christian Rojas Díaz
 
 ![](https://avatars2.githubusercontent.com/u/30396992?v=4&u=20ab63c87a1e5132b1b2eb9bc1075880dd8b8a56&s=150)
 
