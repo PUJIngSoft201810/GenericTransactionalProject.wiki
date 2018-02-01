@@ -7,7 +7,7 @@ Nuestro grupo de desarrollo se llama **G**eneric **T**ransactional **P**roject .
 
 ### Michael Andres Vargas
 
-![](https://)
+![](https://avatars0.githubusercontent.com/u/35834018?s=400&u=9c16495a0f80317288daae9fc19b0d45fe982aa2&v=4)
 
 Estudiante de 7mo semestre de Ingeniería de Sistemas 
 ## Integrantes
