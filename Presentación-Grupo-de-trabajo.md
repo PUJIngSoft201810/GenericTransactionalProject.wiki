@@ -29,6 +29,8 @@ Lenguajes de programacion:  Java, html, php, SQL,C++.
 
 ### Rodolfo Alejandro Arciniegas Bastidas
 
+![](https://github.com/Evasty/testRep/blob/master/oh.jpeg)
+
 Estudiante de Ing. sistemas y Matemáticas en la Pontificia Universidad Javeriana, énfasis en sistemas inteligentes.
 Intereses generales: juegos en linea, natación, lectura, música, investigación, ciencia ficción.
 
