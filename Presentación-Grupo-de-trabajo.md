@@ -25,3 +25,12 @@ Estudiante de Séptimo semestre de **I**ngeniería de **S**istemas, intereses en
 Estudiante de 7mo semestre de Ingeniería de Sistemas en la Pontifica Universidad Javeriana, mi interés principal en la carrera es la construcción de software. Externo a la carrera me apasiona la lectura, el cine y la música.
 
 Lenguajes de programacion:  Java, html, php, SQL,C++.
+
+
+### Rodolfo Alejandro Arciniegas Bastidas
+
+Estudiante de Ing. sistemas y Matemáticas en la Pontificia Universidad Javeriana, énfasis en sistemas inteligentes.
+Intereses generales: juegos en linea, natación, lectura, música, investigación, ciencia ficción.
+
+Lenguajes: C++, Python.
+
