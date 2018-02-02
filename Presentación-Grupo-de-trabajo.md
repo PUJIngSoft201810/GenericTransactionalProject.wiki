@@ -36,7 +36,7 @@ Lenguajes: C++, Python.
 
 ### Juan Sebastian Barreto Mora
 
-![](https://drive.google.com/drive/folders/0B0vnrTFct6wQZTdXSjc0YTNaYkE)
+![](https://avatars3.githubusercontent.com/u/32142955?s=400&u=5e9ed5977dd8ed28adaf99b0419a39dc49bad50c&v=4)
 
 Estudiante de octavo semestre de Ingeniería de sistemas de la Pontifica Universidad Javeriana, con conocimientos en programación de C++, Java, SQL y html, graduado de bachiller del colegio San Bartolomé la Merced, con gusto por el diseño de soluciones y la innovación, experiencia en desarrollo de proyectos academicos en Java, gustos por el cine, el deporte, los videojuegos, y los viajes y nuevas experiencias.
 
