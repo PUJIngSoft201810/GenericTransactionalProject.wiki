@@ -1,4 +1,4 @@
-¡Bienvenido a la -generica- wiki de Generic Transactional Project!
+¡Bienvenido a la wiki de Generic Transactional Project!
 
 [¿Quiénes somos?](https://github.com/PUJIngSoft201810/GenericTransactionalProject/wiki/Presentación-Grupo-de-trabajo)
 
