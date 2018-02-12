@@ -2,7 +2,7 @@
 
 [¿Quiénes somos?](https://github.com/PUJIngSoft201810/GenericTransactionalProject/wiki/Presentación-Grupo-de-trabajo)
 
-A continuación nuestra [propuesta de valor](https://github.com/Evasty/testRep/blob/master/dea/Requerimientos%20Generic%20Transactional%20project.pdf).
+A continuación nuestra [propuesta de valor](https://github.com/PUJIngSoft201810/GenericTransactionalProject/blob/master/presentaci%C3%B3n%20propuesta%20de%20valor.pdf).
 
 Click [aqui](https://docs.google.com/spreadsheets/d/1QmaDIge3o7kVbkaaB24v2I_Q39T8faotR03ZsGiD6sc/edit?usp=sharing) para nuestra lista de requisitos de nuestro sistema de informacion.
 
